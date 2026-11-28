@@ -1,1 +1,1 @@
-{"framework":null,"outputDirectory":".","rewrites":[{"source":"/trends","destination":"/trends/index.html"},{"source":"/trends/","destination":"/trends/index.html"},{"source":"/api/:path*","destination":"https://whop.com/api/:path*"}]}
+{"framework": null, "outputDirectory": "public", "rewrites": [{"source": "/trends", "destination": "/index.html"}, {"source": "/trends/", "destination": "/index.html"}]}
