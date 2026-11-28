@@ -1,0 +1,1 @@
+{"name":"trend","private":true,"version":"1.0.0","scripts":{"check":"node --check local-server.mjs"}}

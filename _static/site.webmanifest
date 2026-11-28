@@ -1,0 +1,86 @@
+{
+  "background_color": "#ffffff",
+  "categories": ["education", "business", "entertainment", "social"],
+  "description": "Whop is your home on the internet. You can discover interesting communities, meet cool people, and even start a business.",
+  "display": "standalone",
+  "display_override": ["minimal-ui"],
+  "icons": [
+    {
+      "src": "/_static/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/_static/android-chrome-256x256.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "602x602",
+      "src": "/_static/maskable_icon.png",
+      "type": "image/png"
+    }
+  ],
+  "name": "Whop",
+  "prefer_related_applications": true,
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "com.whop.whopapp",
+      "url": "https://play.google.com/store/apps/details?id=com.whop.whopapp"
+    }
+  ],
+  "scope": "/",
+  "screenshots": [
+    {
+      "src": "/_static/screenshots/1.jpg",
+      "sizes": "1080x920",
+      "type": "image/jpg",
+      "label": "Home screen showing main navigation and content",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/_static/screenshots/2.jpg",
+      "sizes": "1080x920",
+      "type": "image/jpg",
+      "label": "Discover view displaying various offers",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/_static/screenshots/1.jpg",
+      "sizes": "1080x920",
+      "type": "image/jpg",
+      "label": "Home screen showing main navigation and content",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/_static/screenshots/2.jpg",
+      "sizes": "1080x920",
+      "type": "image/jpg",
+      "label": "Discover view displaying various offers",
+      "form_factor": "narrow"
+    }
+  ],
+  "short_name": "Whop",
+  "shortcuts": [
+    {
+      "name": "Home Feed",
+      "url": "/home-feed/?utm_source=jumplist&utm_medium=shortcut"
+    },
+    {
+      "name": "Notifications",
+      "url": "/notifications/?utm_source=jumplist&utm_medium=shortcut"
+    },
+    {
+      "name": "Direct Messages",
+      "url": "/messages/?utm_source=jumplist&utm_medium=shortcut"
+    },
+    {
+      "name": "Dashboard",
+      "url": "/dashboard/?utm_source=jumplist&utm_medium=shortcut"
+    }
+  ],
+  "start_url": "/",
+  "theme_color": "#ffffff"
+}
